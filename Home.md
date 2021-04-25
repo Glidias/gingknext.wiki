@@ -12,6 +12,6 @@ To set up a room, click on the Top right hand corner Bell icon while viewing a d
 
 You can emb the `/{treeid}` viewing URL by appending `?emb` query string at the end of the URL, which can be useful for iframe embed viewing and such as it won't show the accompanying application user GUI and only show the document itself.
 
-### Testing local hosted JSON files
+### Opening local hosted JSON files
 
-You can nost/run local JSON files at the [/public/templates/](https://github.com/Glidias/gingknext/tree/master/public/templates) folder by using a treeid that is prefixed with a `-` followed by the filename itself. (ie. `/-{jsonFileName}`, eg. `/-heros-journey` https://gingknext.vercel.app/-heros-journey)
+You can host/run local JSON files at the [/public/templates/](https://github.com/Glidias/gingknext/tree/master/public/templates) folder by using a treeid that is prefixed with a `-` followed by the filename itself. (ie. `/-{jsonFileName}`, eg. `/-heros-journey` https://gingknext.vercel.app/-heros-journey)
