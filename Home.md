@@ -6,7 +6,7 @@ I created this mainly (and quickly) to try out React hooks , RoomService and Nex
 
 ### Room sessions
 
-To set up a room, click on the Top right hand corner Bell icon while viewing a doc tree via `/{treeid}`, and once the URL in address bar changes to `/room/{roomid}`, you can share the URL in the address bar for others to join a room session.
+To set up a room, click on the Top right hand corner Bell 🔔 icon while viewing a doc tree via `/{treeid}`, and once the URL in address bar changes to `/room/{roomid}`, you can share the URL in the address bar for others to join a room session.
 
 ### Embed feature (no interface)
 
