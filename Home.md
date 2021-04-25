@@ -14,4 +14,4 @@ You can emb the `/{treeid}` viewing URL by appending `?emb` query string at the 
 
 ### Testing local hosted JSON files
 
-You can test out the JSON files at the [/public/templates/](https://github.com/Glidias/gingknext/tree/master/public/templates) folder by using a treeid that is prefixed with a `-` followed by the filename itself. (ie. `/-{jsonFileName}`, eg. `/-academic-paper` https://gingknext.vercel.app/-heros-journey)
+You can test out the JSON files at the [/public/templates/](https://github.com/Glidias/gingknext/tree/master/public/templates) folder by using a treeid that is prefixed with a `-` followed by the filename itself. (ie. `/-{jsonFileName}`, eg. `/-heros-journey` https://gingknext.vercel.app/-heros-journey)
