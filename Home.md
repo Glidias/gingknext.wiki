@@ -1,6 +1,6 @@
 ## Intro
 
-I created this mainly (and quickly) with React hooks/functional components, RoomService and NextJS as an alternate viewer with some of my personal user preferences/“fixes” made to interaction (for card selection/link clicking, etc) compared to the original website-hosted app which was done in Elm language at https://gingkoapp.com (version 1 stable) and https://gingkowriter.com/ (Version 2). Key difference is it supports shared room hosted viewing of note cards.
+I created this mainly (and quickly) with React hooks/functional components, RoomService and NextJS as an alternate viewer with some of my personal user preferences/“fixes” made to interaction (for card selection/link clicking, etc) compared to the original website-hosted app which was done in Elm language at https://gingkoapp.com (version 1 stable) and https://gingkowriter.com/ (Version 2 wip). Key difference is it supports shared room hosted viewing of note cards.
 
 Currently, you can only use this to view published Gingko legacy (stable) v1 documents at the main `gingkoapp.com` domain.
 
