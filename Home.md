@@ -1,6 +1,6 @@
 ## Intro
 
-I created this mainly (and quickly) with React hooks/functional components, RoomService and NextJS as an alternate viewer with some of my personal preferences/“fixes” made to user interaction ( card selection/link clicking, etc) compared to the original website-hosted app which was done in Elm language at https://gingkoapp.com and https://gingkowriter.com/ respectively. Key difference is it supports shared room hosted viewing of note cards.
+I created this mainly (and quickly) with React hooks/functional components, RoomService and NextJS as an alternate viewer with some of my personal user preferences/“fixes” made to interaction (for card selection/link clicking, etc) compared to the original website-hosted app which was done in Elm language at https://gingkoapp.com and https://gingkowriter.com/. Key difference is it supports shared room hosted viewing of note cards.
 
 ## Usage
 
